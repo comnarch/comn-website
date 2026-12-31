@@ -1,0 +1,7 @@
+---
+/* Rows that open and close. Everything inside is in the page from the start, so search engines can read it. */
+const { items, name, small = false } = Astro.props;
+import Slot from './Slot.astro';
+---
+<div class:list={['acc', { qa: small }]}>{items.map((t, i) => <div class:list={['ai', { shown: !i }]}><h3 class:list={{ see: !small }}><button type="button" id={`${name}b${i}`} aria-expanded={i ? 'false' : 'true'} aria-controls={`${name}p${i}`}>{small ? <span>{t}</span> : <Slot delay={i * .09}>{t}</Slot>}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20"/><path class="v" d="M12 2v20"/></svg></button></h3>
+  <div class="ap" id={`${name}p${i}`} role="region" aria-labelledby={`${name}b${i}`}><div><Fragment set:html={Astro.slots.render('default', [i])} /></div></div></div>)}</div>

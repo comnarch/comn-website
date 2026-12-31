@@ -1,0 +1,7 @@
+---
+import Pic from './Pic.astro';
+import Slot from './Slot.astro';
+const { project: p, delay = 0, cls = '', drift, grow = false, css = '', sizes, first } = Astro.props;
+---
+<a class:list={['card', cls]} href={`/project/${p.slug}`} data-p={p.slug} data-drift={drift} data-grow={grow ? '' : undefined} style={`--a:${p.image.ratio};${css}`}><Pic image={p.image} delay={delay} sizes={sizes} first={first} />
+  <span class="cap see"><strong class="t"><Slot delay={delay + .25} up>{p.title}</Slot></strong><span class="rule"></span><span class="s"><Slot delay={delay + .25}>{p.place}</Slot></span></span></a>

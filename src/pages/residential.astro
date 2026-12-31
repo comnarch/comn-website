@@ -1,0 +1,15 @@
+---
+import Page from '../layouts/Page.astro';
+import Card from '../components/Card.astro';
+import { getContent } from '../lib/content.js';
+const { projects } = await getContent();
+/* Each row places two pictures (or one) on 12 columns: [first column, columns wide, drop].
+   Rows repeat, so new projects find a place by themselves. */
+const STAGGER = [[[1, 7, 0], [9, 4, 13]], [[2, 4, 0], [7, 5, 9]], [[1, 4, 10], [6, 6, 0]], [[2, 3, 0], [6, 6, 11]], [[1, 4, 0], [7, 5, 12]], [[3, 4, 9], [8, 5, 0]], [[4, 5, 0]]];
+const rows = [];
+for (let n = 0, r = 0; n < projects.length; r++) { const row = STAGGER[r % STAGGER.length].map(cell => ({ cell, project: projects[n++] })).filter(x => x.project); rows.push(row); }
+---
+<Page title="Residential projects" id="residential" description="Houses, multi-unit housing and adaptive reuse in Toronto and southern Ontario by COMN Architects." image={projects[0]?.image.src}>
+  <h1 class="vh" tabindex="-1">Residential projects</h1>
+  {rows.map((row, r) => <div class="srow">{row.map(({ cell: [col, span, drop], project }, i) => <Card project={project} delay={i * .14} drift={i ? .07 : -.04} css={`--col:${col};--span:${span};--drop:${drop}`} first={!r} sizes={`(max-width: 760px) 100vw, ${Math.ceil(span * 8)}vw`} />)}</div>)}
+</Page>

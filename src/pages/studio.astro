@@ -1,0 +1,15 @@
+---
+import Page from '../layouts/Page.astro';
+import Pic from '../components/Pic.astro';
+import Press from '../components/Press.astro';
+import { getContent } from '../lib/content.js';
+const { studio, projects } = await getContent();
+/* until a studio photo is chosen in Sanity, the oak stair in Semi Semi stands in, at full size where possible */
+const stair = projects.find(p => p.slug === 'semi-semi')?.sections.find(s => /stair/i.test(s.image.alt))?.image;
+const image = studio.image?.srcset ? studio.image : stair ? { ...stair, alt: studio.image.alt } : studio.image;
+---
+<Page title="Studio" id="studio" description="COMN Architects is a Toronto architecture and interior design studio led by Clarissa Nam and Peter McNeil. Team, awards and publications." image={image.src}>
+  <section class="open"><div class="fade"><h1 tabindex="-1">{studio.heading}</h1><p>{studio.text}</p></div><Pic image={image} first sizes="(max-width: 760px) 100vw, 42vw" /></section>
+  <section class="block"><h2>Studio<div class="bar"></div></h2><ul class="names fade">{studio.team.map(t => <li>{t.name}<span>{t.role}</span></li>)}</ul></section>
+  <section class="block"><h2>Awards and publications<div class="bar"></div></h2><Press items={studio.press} /></section>
+</Page>

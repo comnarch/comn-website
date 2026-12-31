@@ -1,0 +1,4 @@
+---
+const { items } = Astro.props;
+---
+<ul class="list fade">{items.map(i => <li><a href={i.url}><b>{i.source}</b><span>{i.title}</span></a></li>)}</ul>

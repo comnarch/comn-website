@@ -1,0 +1,48 @@
+---
+import '../styles/site.css';
+import Logo from '../components/Logo.astro';
+const { title, description, id, image, data = [] } = Astro.props;
+const full = title ? `${title} | COMN Architects` : 'COMN Architects | Toronto architecture and interior design';
+const url = new URL(Astro.url.pathname.replace(/(index)?(\.html)?$/, ''), Astro.site).href;
+const live = process.env.VERCEL_ENV === 'production' && process.env.SITE_LIVE === 'yes';   /* test addresses stay out of search */
+const firm = { '@context': 'https://schema.org', '@type': 'ProfessionalService', '@id': 'https://www.comnarchitects.com/#firm', name: 'COMN Architects Inc.', url: 'https://www.comnarchitects.com', email: 'info@comnarchitects.com', telephone: '+1-416-961-0051', address: { '@type': 'PostalAddress', streetAddress: '50 Carroll Street', addressLocality: 'Toronto', addressRegion: 'ON', postalCode: 'M4M 3G3', addressCountry: 'CA' }, areaServed: 'Ontario', sameAs: ['https://www.instagram.com/comnarchitects/'] };
+const nav = [['/residential', 'Residential'], ['/commercial', 'Commercial'], ['/studio', 'Studio']];
+const here = id.startsWith('project/') ? 'residential' : id;
+---
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{full}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={url}>
+  {!live && <meta name="robots" content="noindex">}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="COMN Architects">
+  <meta property="og:title" content={full}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={url}>
+  {image && <meta property="og:image" content={new URL(image, Astro.site).href}>}
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/work-sans-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="https://use.typekit.net/lic6fcf.css">
+  <noscript><style>.fade{opacity:1!important}.im .cl{clip-path:none!important}.im img,.tx>span,.ill .hot,.ill .lift{transform:none!important;opacity:1!important}.ap{grid-template-rows:1fr!important}.ap>div{visibility:visible!important}</style></noscript>
+  {[firm, ...data].map(d => <script type="application/ld+json" is:inline set:html={JSON.stringify(d).replace(/</g, '\\u003c')} />)}
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <a class="logo" href="/" aria-label="COMN Architects, home"><Logo /></a>
+  <nav aria-label="Main">{nav.map(([href, t]) => <a href={href} aria-current={here === href.slice(1) ? 'page' : undefined}>{t}</a>)}</nav>
+</header>
+<div id="stage"><div class="page" data-page={id}>
+  <main id="content"><slot /></main>
+  <footer class="fade"><p class="big"><a href="mailto:info@comnarchitects.com">info@comnarchitects.com</a></p>
+    <div><address><span>COMN Architects Inc.<br>50 Carroll Street<br>Toronto ON M4M 3G3</span><span><a href="tel:+14169610051">416 961 0051</a><br><a href="https://www.instagram.com/comnarchitects/">Instagram</a></span></address>
+    <small>©{new Date().getFullYear()} COMN Architects Inc.</small></div></footer>
+</div></div>
+<script>import '../scripts/motion.js';</script>
+</body>
+</html>

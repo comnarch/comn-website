@@ -1,0 +1,16 @@
+---
+import Page from '../layouts/Page.astro';
+import Card from '../components/Card.astro';
+import Press from '../components/Press.astro';
+import { getContent } from '../lib/content.js';
+const { projects, featured, studio } = await getContent();
+const three = featured.map(s => projects.find(p => p.slug === s)).filter(Boolean).slice(0, 3), drift = [-.05, .2, -.12];
+---
+<Page id="home" description="COMN Architects is an award winning Toronto firm practicing architecture and interior design, with residential and commercial projects across southern Ontario." image={three[0]?.image.src}>
+  <h1 class="vh" tabindex="-1">COMN Architects, Toronto</h1>
+  <section class="feat" aria-label="Featured projects">{three.map((p, i) => <Card project={p} delay={i * .15} cls={`f${i + 1}`} drift={drift[i]} grow first={!i} sizes={`(max-width: 760px) 100vw, ${[64, 32, 40][i]}vw`} />)}
+  <p class="all fade"><a class="more" href="/residential">All residential projects</a></p></section>
+  <section class="intro" aria-label="Studio"><div class="say fade"><p class="big">{studio.heading}</p><a class="more" href="/studio">About the studio</a></div>
+  <button class="name" type="button" aria-label="Pause animation: the COM_N logo opens to read Collab: McNeil + Nam"><video class="fade" src="/video/comn-name.mp4" width="754" height="510" muted loop playsinline preload="metadata" aria-hidden="true"></video></button>
+  <div class="rec"><h2>Recent recognition</h2><div class="bar"></div><Press items={studio.press.slice(0, 5)} /></div></section>
+</Page>

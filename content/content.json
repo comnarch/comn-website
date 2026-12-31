@@ -1,0 +1,995 @@
+{
+  "projects": [
+    {
+      "slug": "semi-semi",
+      "title": "Semi Semi",
+      "place": "Toronto",
+      "subtitle": "Two semi-detached homes on a narrow corner lot in Toronto’s east end, each 1,000 square feet.",
+      "image": {
+        "src": "/img/semi-semi.jpg",
+        "alt": "Evening view of the exterior",
+        "ratio": 1.5
+      },
+      "stats": [
+        {
+          "label": "Total area",
+          "value": "2,000 sf"
+        },
+        {
+          "label": "Homes",
+          "value": "2"
+        },
+        {
+          "label": "Area of each home",
+          "value": "1,000 sf"
+        },
+        {
+          "label": "Lot",
+          "value": "16’ x 78’"
+        },
+        {
+          "label": "Building type",
+          "value": "Semi-detached infill"
+        },
+        {
+          "label": "Location",
+          "value": "Toronto, near Greektown"
+        },
+        {
+          "label": "Recognition",
+          "value": "OAA Design Excellence Award, 2020"
+        },
+        {
+          "label": "Photography",
+          "value": "Doublespace Photography"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "left-wide",
+          "image": {
+            "src": "/img/semi2.jpg",
+            "alt": "Kitchen and dining area",
+            "ratio": 1.5
+          },
+          "text": [
+            "In the City of Toronto, single family detached homes have become out of reach for many, and intensification efforts have come mainly in the form of high-rise condominiums. There is a lack of medium density, ground-related housing options, often referred to as the “missing middle”.",
+            "Semi Semi is a small-scale residential intensification project, self-initiated by a pair of young architects seeking to put down roots in Toronto. Previously the site of a dilapidated single-family dwelling, the 16’ x 78’ lot on a busy corner in the city’s east end was severed to allow for two 1000 square foot semi-detached homes; one for the married architects to reside, while the other is currently used for long-term rental accommodation."
+          ]
+        },
+        {
+          "layout": "right-narrow",
+          "image": {
+            "src": "/img/semi3.jpg",
+            "alt": "Stair detail",
+            "ratio": 0.773
+          },
+          "text": [
+            "In response to the site’s busy location and limited footprint, the homes are organized vertically in a split-level configuration. Each function-specific level bleeds into the next, with an openness and sequence of space evocative of a much larger home. Open riser stairs and a minimal all-white kitchen blend in seamlessly and reduce visual mass. To ensure acoustic separation between the homes, living spaces are located at either end, with service spaces stacked adjacent to the central party wall."
+          ]
+        },
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/semi5.jpg",
+            "alt": "Upper level bedroom and courtyard",
+            "ratio": 1.473
+          },
+          "text": []
+        },
+        {
+          "layout": "left-narrow",
+          "image": {
+            "src": "/img/semi4.jpg",
+            "alt": "Afternoon view of the exterior",
+            "ratio": 0.75
+          },
+          "text": [
+            "Techniques for natural lighting in an urban environment, while ensuring that a certain level of privacy is maintained, are also explored. Living spaces are elevated from street level, with large west-facing windows located just above passers-by. Perforated anodized aluminum provides screening for the interior, as well as the top-level courtyards, carved out to create outdoor space and secluded light-filled bedrooms."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hcd-house",
+      "title": "HCD House",
+      "place": "Toronto",
+      "subtitle": "A 1921 Craftsman home in Lawrence Park, opened up around a two storey library.",
+      "image": {
+        "src": "/img/hcd-house.jpg",
+        "alt": "Library",
+        "ratio": 0.785
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "3,150 sf"
+        },
+        {
+          "label": "Original house built",
+          "value": "1921"
+        },
+        {
+          "label": "Library height",
+          "value": "2 storeys"
+        },
+        {
+          "label": "Location",
+          "value": "Lawrence Park, Toronto"
+        },
+        {
+          "label": "Heritage status",
+          "value": "Blythwood Road Heritage Conservation District"
+        },
+        {
+          "label": "Recognition",
+          "value": "Best Signature Space, Designlines Best in Design Awards, 2026"
+        },
+        {
+          "label": "Photography",
+          "value": "Doublespace"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "left-wide",
+          "image": {
+            "src": "/img/hcd2.jpg",
+            "alt": "Library and staircase",
+            "ratio": 1.333
+          },
+          "text": [
+            "Located in Toronto’s Lawrence Park neighbourhood, Blythwood Road was constructed as a link between Yonge Street and the first north-south street to its east, Bayview Avenue. In 2003 the Blythwood Road Heritage Conservation District (HCD) was created, establishing guidelines to ensure that alterations to buildings within the district “enhance and sustain the unique heritage character of the District”. The District contains buildings from a range of periods, including our Client’s Craftsman home, built in 1921."
+          ]
+        },
+        {
+          "layout": "right-narrow",
+          "image": {
+            "src": "/img/hcd3.jpg",
+            "alt": "Stair",
+            "ratio": 0.75
+          },
+          "text": [
+            "Our challenge was to update and expand the home with expansive light-filled spaces, while retaining the scale, proportion, and character of the existing structure.",
+            "We designed common spaces to reflect the Owner’s love for books, music, and entertaining. The dramatic two storey library was carved out of the existing volume, filtering light into the centre of the home, while acting as a backdrop for intimate musical performances."
+          ]
+        },
+        {
+          "layout": "left-narrow",
+          "image": {
+            "src": "/img/hcd4.jpg",
+            "alt": "Library, dining room and courtyard",
+            "ratio": 0.75
+          },
+          "text": [
+            "In the spirit of Craftsman homes of years past, we designed custom dining furniture as an extension of the architecture. Exposed joinery details and classic forms recall the home’s heritage roots.",
+            "Progressing to the rear of the home, a landscaped courtyard separates the kitchen and solarium from living spaces, and clearly delineates the old home from the new addition."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sunnyend",
+      "title": "Sunny End",
+      "place": "Newmarket",
+      "subtitle": "A house in Newmarket where the main rooms look onto a planted garden.",
+      "image": {
+        "src": "/img/sunny-end.jpg",
+        "alt": "Exterior rendering of front",
+        "ratio": 0.75
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "3,300 sf"
+        },
+        {
+          "label": "Location",
+          "value": "Newmarket"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/sun2.jpg",
+            "alt": "Piano room",
+            "ratio": 1.333
+          },
+          "text": []
+        },
+        {
+          "layout": "right-narrow",
+          "image": {
+            "src": "/img/sun3.jpg",
+            "alt": "Foyer",
+            "ratio": 0.75
+          },
+          "text": []
+        }
+      ]
+    },
+    {
+      "slug": "stclarens4+1",
+      "title": "St. Clarens 4+1",
+      "place": "Toronto",
+      "subtitle": "A pale brick residential building in Toronto, paired with a laneway suite.",
+      "image": {
+        "src": "/img/st-clarens.jpg",
+        "alt": "Exterior rendering from corner",
+        "ratio": 1
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "5,600 sf"
+        },
+        {
+          "label": "Location",
+          "value": "Toronto"
+        },
+        {
+          "label": "Includes",
+          "value": "Laneway suite"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/stc2.jpg",
+            "alt": "Exterior rendering of north facade",
+            "ratio": 1.43
+          },
+          "text": []
+        },
+        {
+          "layout": "left-narrow",
+          "image": {
+            "src": "/img/stc3.jpg",
+            "alt": "Exterior rendering of laneway suite",
+            "ratio": 0.75
+          },
+          "text": []
+        }
+      ]
+    },
+    {
+      "slug": "grange-place",
+      "title": "Grange Place",
+      "place": "Toronto",
+      "subtitle": "Twelve purpose-built rental homes facing a laneway, behind a 1930s walk-up near the Art Gallery of Ontario.",
+      "image": {
+        "src": "/img/grange-place.jpg",
+        "alt": "Exterior front",
+        "ratio": 0.8
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "9,000 sf"
+        },
+        {
+          "label": "Rental units",
+          "value": "12"
+        },
+        {
+          "label": "Unit types",
+          "value": "1, 2 and 3 bedroom"
+        },
+        {
+          "label": "Location",
+          "value": "Toronto, near the Art Gallery of Ontario"
+        },
+        {
+          "label": "Tenure",
+          "value": "Purpose-built rental"
+        },
+        {
+          "label": "Existing building",
+          "value": "1930s walk-up, kept at the street front"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "left-narrow",
+          "image": {
+            "src": "/img/gr2.jpg",
+            "alt": "Exterior from lane",
+            "ratio": 0.718
+          },
+          "text": [
+            "Grange Place is located in a desirable and well-connected neighbourhood, steps away from transit, schools, parks, the Art Gallery of Ontario, Chinatown, and numerous other amenities. However, like many similar neighbourhoods in Toronto, it is comprised of mainly low-rise, low-density housing.",
+            "An existing 1930s walk-up apartment building occupies the site’s street front. The larger rear portion of the site is vacant, despite facing a well-activated laneway. This presents an opportunity to unlock additional housing on the site in a sensitive, contextually driven manner."
+          ]
+        },
+        {
+          "layout": "right-wide",
+          "image": {
+            "src": "/img/gr3.jpg",
+            "alt": "Diagram of the site with the new building in red",
+            "ratio": 1.605
+          },
+          "text": [
+            "We designed 12 purpose-built rental units, including a variety of 1-bedroom, 2-bedroom, and 3-bedroom units in a separate volume behind the existing building. Residents access their homes from a landscaped pedestrian mews along the southern side, which buffers the entrances from the laneway and provides the suites with direct sunlight. The building’s form, window rhythm and exterior details are influenced by the historical homes and apartments in the neighbourhood."
+          ]
+        },
+        {
+          "layout": "left-wide",
+          "image": {
+            "src": "/img/gr4.jpg",
+            "alt": "Exterior aerial",
+            "ratio": 1
+          },
+          "text": []
+        }
+      ]
+    },
+    {
+      "slug": "jasper",
+      "title": "The Jasper",
+      "place": "Toronto",
+      "subtitle": "A 60-unit rental building in Cabbagetown, shaped by the brick and scale of its historic neighbours.",
+      "image": {
+        "src": "/img/the-jasper.jpg",
+        "alt": "Exterior rendering of north facade",
+        "ratio": 1
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "67,500 sf"
+        },
+        {
+          "label": "Rental units",
+          "value": "60"
+        },
+        {
+          "label": "Location",
+          "value": "Cabbagetown, Toronto"
+        },
+        {
+          "label": "Tenure",
+          "value": "Purpose-built rental"
+        },
+        {
+          "label": "Main material",
+          "value": "Brick"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "left-wide",
+          "image": {
+            "src": "/img/jas2.jpg",
+            "alt": "Street-level shops and entrance",
+            "ratio": 1
+          },
+          "text": [
+            "The Jasper is a new 60-unit purpose built rental building. Inspired by the character and materials of Cabbagetown’s traditional structures, the design honors the past while embracing the future. The building’s massing reflects the scale and rhythm of its historic context, using carefully selected materials that echo the local architectural vernacular."
+          ]
+        },
+        {
+          "layout": "right-narrow",
+          "image": {
+            "src": "/img/jas3.jpg",
+            "alt": "Brick and balcony detail",
+            "ratio": 1
+          },
+          "text": [
+            "Its façade integrates warm brickwork and artisanal detailing, creating a harmonious dialogue with the surrounding heritage buildings."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ALMA",
+      "title": "ALMA",
+      "place": "Guelph",
+      "subtitle": "A former hotel and conference centre in Guelph, re-imagined as 180 beds of student housing.",
+      "image": {
+        "src": "/img/alma.jpg",
+        "alt": "Atrium with students at long tables",
+        "ratio": 0.667
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "85,000 sf"
+        },
+        {
+          "label": "Student beds",
+          "value": "180"
+        },
+        {
+          "label": "Location",
+          "value": "Guelph, near the University of Guelph"
+        },
+        {
+          "label": "Former use",
+          "value": "Hotel and conference centre"
+        },
+        {
+          "label": "Recognition",
+          "value": "Development of the Year, NAIOP Rex Awards, 2024"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "left-wide",
+          "image": {
+            "src": "/img/alma2.jpg",
+            "alt": "Atrium and mezzanine",
+            "ratio": 1.294
+          },
+          "text": [
+            "Located near the University of Guelph, ALMA provides 180 beds of purpose-built student housing accommodation in an underserved market. Formerly a hotel and conference centre, the building was completely re-imagined, to provide students with spacious suites and numerous amenities."
+          ]
+        },
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/alma3.jpg",
+            "alt": "Shared kitchen",
+            "ratio": 1.632
+          },
+          "text": []
+        }
+      ]
+    },
+    {
+      "slug": "sugar-maple-house",
+      "title": "Sugar Maple House",
+      "place": "Toronto",
+      "subtitle": "A dark brick house in Toronto with a planted canopy over its front entrance.",
+      "image": {
+        "src": "/img/sugar-maple-house.jpg",
+        "alt": "Exterior elevation",
+        "ratio": 1
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "3,500 sf"
+        },
+        {
+          "label": "Location",
+          "value": "Toronto"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/sug3.jpg",
+            "alt": "Living and dining",
+            "ratio": 1.778
+          },
+          "text": []
+        },
+        {
+          "layout": "right-narrow",
+          "image": {
+            "src": "/img/sug2.jpg",
+            "alt": "Front entrance",
+            "ratio": 0.75
+          },
+          "text": []
+        }
+      ]
+    },
+    {
+      "slug": "piano-towns",
+      "title": "Piano Towns",
+      "place": "Toronto",
+      "subtitle": "A row of brick townhouses on a Toronto corner, with terraces along the top floor.",
+      "image": {
+        "src": "/img/piano-towns.jpg",
+        "alt": "Exterior details",
+        "ratio": 0.769
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "10,800 sf"
+        },
+        {
+          "label": "Building type",
+          "value": "Townhouses"
+        },
+        {
+          "label": "Location",
+          "value": "Toronto"
+        },
+        {
+          "label": "Photography",
+          "value": "Doublespace Photography"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/pia2.jpg",
+            "alt": "Overall view from the north",
+            "ratio": 1.5
+          },
+          "text": []
+        },
+        {
+          "layout": "left-narrow",
+          "image": {
+            "src": "/img/pia3.jpg",
+            "alt": "Townhouse entry",
+            "ratio": 0.667
+          },
+          "text": []
+        }
+      ]
+    },
+    {
+      "slug": "akwa-honsta",
+      "title": "Akwa Honsta",
+      "place": "Toronto",
+      "subtitle": "An addition of 28 new suites for a non-profit housing provider in Toronto’s east end.",
+      "image": {
+        "src": "/img/akwa-honsta.jpg",
+        "alt": "Exterior daytime view of the south facade",
+        "ratio": 1
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "31,200 sf"
+        },
+        {
+          "label": "New suites",
+          "value": "28"
+        },
+        {
+          "label": "Renovated suites",
+          "value": "8"
+        },
+        {
+          "label": "Barrier-free suites",
+          "value": "25%"
+        },
+        {
+          "label": "Suite types",
+          "value": "1 and 2 bedroom"
+        },
+        {
+          "label": "Address",
+          "value": "136 Kingston Road, Toronto"
+        },
+        {
+          "label": "Funding",
+          "value": "City of Toronto Open Door Affordable Housing Program"
+        },
+        {
+          "label": "Client",
+          "value": "Akwa Honsta, non-profit housing"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "left-wide",
+          "image": {
+            "src": "/img/akw4.jpg",
+            "alt": "The new addition beside the existing building",
+            "ratio": 1
+          },
+          "text": [
+            "Akwa Honsta is a non-profit housing company that provides Rent Geared to Income and market apartments to members of the aboriginal community. They currently operate two apartment buildings in Toronto’s east end, with a total of 117 units.",
+            "The organization was successful in receiving a grant from the City of Toronto’s Open Door Affordable Housing Program, and we were asked to design an extension to the larger apartment building, 136 Kingston Road.",
+            "The existing building is three storeys, with a basement that has a walkout at the rear. The parking lot is underutilized, with less than half of the spaces occupied. By repurposing some of this area to extend the building, it was possible to add a significant number of new rent-geared-to-income apartments, with minimal impact to the building’s surroundings, or its current residents."
+          ]
+        },
+        {
+          "layout": "right-narrow",
+          "image": {
+            "src": "/img/akw3.jpg",
+            "alt": "Glazed stair",
+            "ratio": 0.667
+          },
+          "text": [
+            "By taking advantage of the topography at the rear, we were able to add a new lower floor level, with additional suites and common area. It also helped us to create a more engaging entrance, connected to a new landscaped amenity area.",
+            "The building does not currently have an elevator or barrier-free entrance. Both will be included in the new addition. Also, of the 28 new and 8 renovated suites, 25% will be barrier-free. The suites are a mix of 1 and 2 bedroom layouts.",
+            "The design of the extension takes cues from the existing 1950’s building, with a restrained material palette and modernist details."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "summerhill-terraces",
+      "title": "Summerhill Terraces",
+      "place": "Toronto",
+      "subtitle": "A new facade for a Toronto home, carved with two secluded terraces that bring in natural light.",
+      "image": {
+        "src": "/img/summerhill-terraces.jpg",
+        "alt": "Exterior view at dusk",
+        "ratio": 0.8
+      },
+      "stats": [
+        {
+          "label": "Secluded terraces",
+          "value": "2"
+        },
+        {
+          "label": "Location",
+          "value": "Summerhill, Toronto"
+        },
+        {
+          "label": "Work",
+          "value": "Renovation with a new facade"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "left-narrow",
+          "image": {
+            "src": "/img/sum2.jpg",
+            "alt": "Daytime exterior view",
+            "ratio": 0.8
+          },
+          "text": [
+            "Our Client’s goal for the renovation of their home in Toronto’s Summerhill neighbourhood was twofold: design a new facade that maximizes natural light, and create a variety of outdoor spaces for them to enjoy during the warmer months.",
+            "Many different configurations, with varying degrees of privacy and natural light, were explored. The result is a monolithic form which organizes a pair of secluded terraces, interconnecting with existing interior spaces to provide a sense of openness and give life to the facade."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sunday-school-lofts",
+      "title": "Sunday School Lofts",
+      "place": "Toronto",
+      "subtitle": "A 1925 church near the Danforth, restored and joined to a new four-storey, 32-unit residence.",
+      "image": {
+        "src": "/img/sunday-school-lofts.jpg",
+        "alt": "Aerial view toward downtown Toronto",
+        "ratio": 1
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "32,500 sf"
+        },
+        {
+          "label": "Units",
+          "value": "32"
+        },
+        {
+          "label": "Storeys",
+          "value": "4"
+        },
+        {
+          "label": "Church built",
+          "value": "1925"
+        },
+        {
+          "label": "Location",
+          "value": "Danforth and Dewhurst, Toronto"
+        },
+        {
+          "label": "Original architect",
+          "value": "George Thomas Evans"
+        },
+        {
+          "label": "Recognition",
+          "value": "Heritage Toronto Award nominee, 2022"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/ssl2.jpg",
+            "alt": "The restored church front and the new residence",
+            "ratio": 1.5
+          },
+          "text": []
+        },
+        {
+          "layout": "left-wide",
+          "image": {
+            "src": "/img/ssl3.jpg",
+            "alt": "Lobby",
+            "ratio": 1
+          },
+          "text": [
+            "Located near the corner of Danforth and Dewhurst, Sunday School Lofts carefully integrates a new four-storey 32-unit residence with the historic Temple Baptist Church. Built in 1925, Temple Baptist Church is a two-and-a-half storey brick building designed by Hamilton-based architect George Thomas Evans in the Georgian Classical Style.",
+            "The existing context and heritage building were instrumental in guiding the design for the residential addition. The new portion has been composed as a restrained massing, clad in distinct but complementary brick, to clearly distinguish old from new. The façade’s most evident feature, three identical stained-glass windows, have been completely rebuilt and adapted to suit the building’s new use.",
+            "Common spaces at Sunday School Lofts also take cues from the building’s heritage facade."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "beach-area-3-house",
+      "title": "Beach Area 3 House",
+      "place": "Wasaga Beach",
+      "subtitle": "A multi-generational cottage steps from Georgian Bay, with light-filled rooms under vaulted ceilings.",
+      "image": {
+        "src": "/img/beach-area-3-house.jpg",
+        "alt": "Exterior view from the road",
+        "ratio": 1
+      },
+      "stats": [
+        {
+          "label": "Area",
+          "value": "1,700 sf"
+        },
+        {
+          "label": "Location",
+          "value": "Wasaga Beach, Georgian Bay"
+        },
+        {
+          "label": "Building type",
+          "value": "Multi-generational cottage"
+        }
+      ],
+      "sections": [
+        {
+          "layout": "full",
+          "image": {
+            "src": "/img/bea2.jpg",
+            "alt": "Living, dining and kitchen",
+            "ratio": 1.333
+          },
+          "text": []
+        },
+        {
+          "layout": "left-narrow",
+          "image": {
+            "src": "/img/bea3.jpg",
+            "alt": "Entrance view",
+            "ratio": 1
+          },
+          "text": [
+            "Beach Area 3 House is a new multi-generational cottage located steps from the sandy shores of Georgian Bay. The building’s form and material palette recall the coastal architecture of its surroundings. Inside, intersecting vaulted ceilings create airy light-filled living spaces."
+          ]
+        }
+      ]
+    }
+  ],
+  "featured": [
+    "semi-semi",
+    "hcd-house",
+    "jasper"
+  ],
+  "studio": {
+    "heading": "COMN Architects is an award winning design firm practicing architecture and interior design. We combine the innovative with the pragmatic, creating well-crafted, timeless, and considered spaces.",
+    "text": "Based in Toronto, the studio specializes in commercial and residential projects.",
+    "image": {
+      "src": "/img/semi3.jpg",
+      "alt": "Oak stair in Semi Semi",
+      "ratio": 0.77
+    },
+    "team": [
+      {
+        "name": "Clarissa Nam",
+        "role": "OAA, partner"
+      },
+      {
+        "name": "Peter McNeil",
+        "role": "OAA, partner"
+      },
+      {
+        "name": "Brendan McDonald",
+        "role": "OAA intern architect"
+      },
+      {
+        "name": "Declan Roberts",
+        "role": "OAA intern architect"
+      },
+      {
+        "name": "Elizabeth Owen",
+        "role": "Office and accounting manager"
+      }
+    ],
+    "press": [
+      {
+        "source": "Wallpaper* (2026)",
+        "title": "Inside this Toronto home, heritage and modern living combine",
+        "url": "https://www.wallpaper.com/architecture/residential/hcd-house-toronto-home-comn-architects-canada"
+      },
+      {
+        "source": "Designlines Best in Design Awards (2026)",
+        "title": "HCD House, Best Signature Space",
+        "url": "https://www.azuremagazine.com/article/announcing-the-winners-of-designlines-magazines-bdas/"
+      },
+      {
+        "source": "Globe and Mail (2026)",
+        "title": "Grey clouds hang over Toronto real estate, but some see a silver lining",
+        "url": "https://www.theglobeandmail.com/real-estate/toronto/article-weak-outlook-small-scale-development-niche/"
+      },
+      {
+        "source": "Twenty + Change (2024)",
+        "title": "Emerging Firm",
+        "url": "https://www.canadianarchitect.com/twenty-change-comn-architects/"
+      },
+      {
+        "source": "NAIOP Rex Awards (2024)",
+        "title": "Development of the Year, Alma",
+        "url": "https://torontonaiop.org/2024/06/21/congratulations-to-the-22nd-annual-rex-awards-winners/"
+      },
+      {
+        "source": "Heritage Toronto Award (2022)",
+        "title": "Nominee, Sunday School Lofts",
+        "url": "https://www.heritagetoronto.org/programs/heritage-toronto-awards/2022-built-heritage-nominees/sunday-school-lofts/"
+      },
+      {
+        "source": "Globe and Mail (2021)",
+        "title": "Three stained glass sisters shine again in Toronto’s Greektown",
+        "url": "https://www.theglobeandmail.com/real-estate/toronto/article-three-stained-glass-sisters-shine-again-in-torontos-greektown/"
+      },
+      {
+        "source": "OAA Design Excellence Award (2020)",
+        "title": "Semi Semi",
+        "url": "https://www.oaa.on.ca/whats-on/awards/awards-gallery/awards-detail/semi-semi-toronto-on-"
+      },
+      {
+        "source": "Dwell (2020)",
+        "title": "How an Architect Couple Built Their Dream Home in Toronto’s Tight Housing Market",
+        "url": "https://www.dwell.com/article/semisemi-comn-architects-570378cc"
+      },
+      {
+        "source": "Dezeen (2020)",
+        "title": "Semi Semi by COMN Architects comprises two matching homes on a lot in Toronto",
+        "url": "https://www.dezeen.com/2020/01/25/semi-semi-comn-architects-toronto/"
+      }
+    ]
+  },
+  "commercial": {
+    "heading": "We collaborate with interior designers, building owners, and property managers to provide customized architectural solutions that meet the unique needs of each project.",
+    "expertise": [
+      {
+        "title": "Fire Separations",
+        "drawing": "fire",
+        "text": "Almost any change to a tenant space can affect how the building contains fire and smoke. We review the existing conditions, confirm the rating that each wall, floor opening and glazed screen needs, and detail the assemblies so they can be permitted, built and inspected.",
+        "items": [
+          "Fire and smoke rated partitions",
+          "Public corridors and demising walls",
+          "Floor openings",
+          "Fire rated glazing"
+        ]
+      },
+      {
+        "title": "Public Corridors",
+        "drawing": "corridor",
+        "text": "When a full floor is divided for several tenants, they need a shared route to the exits. We plan the corridor, demising walls and egress doors together, so the floor meets the building code and each tenant keeps as much usable space as possible.",
+        "items": [
+          "New and reconfigured egress doors",
+          "Full floor demising",
+          "Existing layout modifications"
+        ]
+      },
+      {
+        "title": "Feasibility Studies",
+        "drawing": "feasibility",
+        "text": "Before you sign a lease, buy a building or commit to a design, it helps to know what the space can support. We look at use, code compliance, layout and accessibility, then set out what is possible, what work it involves and which approvals to expect.",
+        "items": [
+          "Change of use",
+          "Building code compliance review",
+          "Space planning",
+          "Accessibility upgrades"
+        ]
+      },
+      {
+        "title": "Building Envelope",
+        "drawing": "envelope",
+        "text": "Changing an exterior wall affects weather protection, comfort, noise and how the building meets the street. We design and detail new openings, windows, doors, stairs and ramps to work with the construction that is already there.",
+        "items": [
+          "Exterior wall modifications",
+          "New windows and doors",
+          "Stairs and ramps",
+          "Acoustics"
+        ]
+      }
+    ],
+    "clientsIntro": "We’ve successfully completed hundreds of commercial and industrial projects in Toronto and throughout southern Ontario, for many of Canada’s most respected companies.",
+    "clients": [
+      "Brookfield",
+      "Colliers",
+      "First Gulf",
+      "Oxford",
+      "Crown Realty Partners",
+      "Hullmark",
+      "Northam Realty Advisors",
+      "GWL Realty Advisors",
+      "Cadillac Fairview",
+      "Forum"
+    ],
+    "faqHeading": "Do I need an architect for corridor, fire separation or exterior wall work in Ontario?",
+    "faqChecked": "December 31, 2026",
+    "faq": [
+      {
+        "question": "Do I need an architect to change a public corridor in Ontario?",
+        "answer": [
+          "Usually, yes. If an office or retail building is over three storeys, or over 600 square metres (6,458 sq. ft.) in gross area, work that affects a public corridor requires an architect.",
+          "Ontario’s Architects Act lets other designers handle interior spaces only when the work does not affect life safety, public corridors, or exits. Common triggers include dividing a full floor into multiple suites, or adding a door to a rated corridor wall."
+        ],
+        "list": [],
+        "after": [],
+        "sources": [
+          {
+            "label": "Architects Act, Section 11(3)",
+            "url": "https://www.ontario.ca/laws/statute/90a26"
+          }
+        ]
+      },
+      {
+        "question": "Do I need an architect to change a fire separation in Ontario?",
+        "answer": [
+          "Usually, yes. If an office or retail building is over three storeys, or over 600 square metres (6,458 sq. ft.) in gross area, work that affects a fire separation requires an architect.",
+          "Ontario’s Architects Act lets other designers handle interior spaces only when the work does not affect life safety, public corridors, or exits. Common triggers include moving a fire-rated wall between tenants, or cutting an opening through a rated floor."
+        ],
+        "list": [],
+        "after": [],
+        "sources": [
+          {
+            "label": "Architects Act, Section 11(3)",
+            "url": "https://www.ontario.ca/laws/statute/90a26"
+          }
+        ]
+      },
+      {
+        "question": "Do I need an architect to change an exterior wall, window, or entrance?",
+        "answer": [
+          "Usually, yes, under the same building size limits. Any work that changes how an exterior wall is built—or where it sits—falls outside the interior design exemption. Adding a new entrance, enlarging window openings, or recladding a facade all require an architect on office and retail buildings over three storeys or 600 square metres.",
+          "Exterior signs, finishes, and display windows tied to an interior fit-out can be exempt, provided they do not alter the wall assembly, structure, exits, or fire separations."
+        ],
+        "list": [],
+        "after": [],
+        "sources": [
+          {
+            "label": "Architects Act, Section 11(3)",
+            "url": "https://www.ontario.ca/laws/statute/90a26"
+          }
+        ]
+      },
+      {
+        "question": "Which commercial buildings are exempt from needing an architect?",
+        "answer": [
+          "Buildings up to three storeys and 600 square metres (6,458 sq. ft.) in gross area are exempt if used for business, personal services, retail, industrial, residential, or agricultural purposes. This limit applies to the entire building, not the size of your individual unit—a small office on the tenth floor is still in a large building.",
+          "Assembly and institutional uses, such as restaurants, clinics with overnight care, and places of worship, require an architect at any size (with minor exceptions for small restaurants designed by an OAA Licensed Technologist)."
+        ],
+        "list": [],
+        "after": [],
+        "sources": [
+          {
+            "label": "Architects Act, Section 11(3)",
+            "url": "https://www.ontario.ca/laws/statute/90a26"
+          },
+          {
+            "label": "Ontario Association of Architects",
+            "url": "https://www.oaa.on.ca/working-with-an-architect/when-do-you-need-an-architect"
+          }
+        ]
+      },
+      {
+        "question": "Can an interior designer do an office fit-out without an architect?",
+        "answer": [
+          "Yes, as long as the scope stays clear of six restricted areas:"
+        ],
+        "list": [
+          "Structural elements",
+          "Fire separations and fire safety systems",
+          "Main entrances and public corridors",
+          "Exits",
+          "Exterior wall construction or location",
+          "Added usable floor space (such as a mezzanine or floor infill)"
+        ],
+        "after": [
+          "If your project affects any of these six items, an architect can take legal responsibility for that specific scope while your BCIN interior designer leads the rest of the fit-out. We regularly collaborate with interior designers in this way."
+        ],
+        "sources": [
+          {
+            "label": "Architects Act, Section 11(3)",
+            "url": "https://www.ontario.ca/laws/statute/90a26"
+          }
+        ]
+      }
+    ]
+  }
+}

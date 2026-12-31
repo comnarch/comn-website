@@ -1,0 +1,19 @@
+---
+import Page from '../../layouts/Page.astro';
+import Pic from '../../components/Pic.astro';
+import Slot from '../../components/Slot.astro';
+import { getContent } from '../../lib/content.js';
+export async function getStaticPaths() {
+  const { projects } = await getContent();
+  return projects.map((p, i) => ({ params: { slug: p.slug }, props: { p, next: projects[(i + 1) % projects.length] } }));
+}
+const { p, next } = Astro.props;
+const about = { '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.title, description: p.subtitle, locationCreated: p.place, creator: { '@id': 'https://www.comnarchitects.com/#firm' } };
+---
+<Page title={`${p.title}, ${p.place}`} id={`project/${p.slug}`} description={p.subtitle || `${p.title}, a project in ${p.place} by COMN Architects.`} image={p.image.src} data={[about]}>
+  <section class="ph"><div class="words"><h1 tabindex="-1"><Slot delay={.1}>{p.title}</Slot></h1>{p.subtitle && <p><Slot delay={.24}>{p.subtitle}</Slot></p>}</div><Pic image={p.image} first /></section>
+  {p.stats.length > 0 && <section class="stats" aria-labelledby="sh"><h2 id="sh">Project statistics</h2><div class="bar"></div>
+    <dl class="facts fade">{p.stats.map(s => <div><dt>{s.label}</dt><dd>{s.value}</dd></div>)}</dl></section>}
+  {p.sections.map(s => <section class:list={['sec', s.layout]}><Pic image={s.image} sizes={`(max-width: 760px) 100vw, ${s.layout === 'full' ? 84 : /wide/.test(s.layout) ? 58 : 42}vw`} />{s.text.length > 0 && <div class="copy fade">{s.text.map(t => <p>{t}</p>)}</div>}</section>)}
+  <a class="next card" href={`/project/${next.slug}`} data-p={next.slug}><Pic image={next.image} ratio={1.9} /><span class="cap see"><small>Next project</small><strong class="t"><Slot delay={.15} up>{next.title}</Slot></strong><span class="rule"></span><span class="s"><Slot delay={.15}>{next.place}</Slot></span></span></a>
+</Page>
