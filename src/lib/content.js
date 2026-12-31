@@ -12,6 +12,10 @@ const builder = createImageUrlBuilder(config);
 const QUERY = `{
   "home": *[_type == "home"] | order(_updatedAt desc)[0]{ "order": projects[]->slug.current, "featured": featured[]->slug.current },
   "projects": *[_type == "project" && defined(slug.current)]{ "slug": slug.current, title, "place": subtitle, line, stats[]{label, value}, mainImage, sections[]{layout, image, text} },
+  "about": *[_type == "info" && slug.current == "about"] | order(_updatedAt desc)[0]{
+    "press": sections[_type == "publications"][0].items[]{ "source": title, "title": subtitle, "url": href },
+    "team": sections[_type == "studio"][0].items[]{ name, role }
+  },
   "studio": *[_type == "studioPage"][0],
   "commercial": *[_type == "commercialPage"][0]
 }`;
@@ -32,6 +36,11 @@ export function picture(img) {
 const paragraphs = blocks => (blocks || []).map(b => (b.children || []).map(s => s.text).join('').trim()).filter(Boolean);
 const filled = o => Object.fromEntries(Object.entries(o || {}).filter(([k, v]) => k[0] !== '_' && v != null && v !== '' && !(Array.isArray(v) && !v.length)));
 
+/* The team, awards and publications are kept on the Info Page "about" in Sanity. Quotation marks and brackets
+   typed there for the previous site are left out here. */
+const press = items => (items || []).filter(i => i.source).map(i => ({ ...i, title: (i.title || '').trim().replace(/^["“](.*)["”]$/, '$1').replace(/(\w)'(\w)/g, '$1’$2') }));
+const team = items => (items || []).filter(t => t.name).map(t => ({ name: t.name, role: sentence((t.role || '').replace(/^\((.*)\)$/, '$1').replace(/ \((.*)\)$/, ', $1')) }));
+
 export function merge(data) {
   const words = Object.fromEntries(local.projects.map(p => [p.slug, p]));
   const found = Object.fromEntries(data.projects.map(p => [p.slug, p]));
@@ -46,7 +55,7 @@ export function merge(data) {
     };
   }).filter(p => p.image);
   const page = (l, r) => { const s = filled(r); if (s.image) s.image = picture(s.image); return { ...l, ...s }; };
-  return { ...local, projects, featured: data.home?.featured?.length ? data.home.featured : local.featured, studio: page(local.studio, data.studio), commercial: page(local.commercial, data.commercial) };
+  return { ...local, projects, featured: data.home?.featured?.length ? data.home.featured : local.featured, studio: page(page(local.studio, { press: press(data.about?.press), team: team(data.about?.team) }), data.studio), commercial: page(local.commercial, data.commercial) };
 }
 
 let once;
