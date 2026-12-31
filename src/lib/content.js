@@ -11,7 +11,7 @@ const builder = createImageUrlBuilder(config);
 
 const QUERY = `{
   "home": *[_type == "home"] | order(_updatedAt desc)[0]{ "order": projects[]->slug.current, "featured": featured[]->slug.current },
-  "projects": *[_type == "project" && defined(slug.current)]{ "slug": slug.current, title, "place": subtitle, line, stats[]{label, value}, mainImage, sections[]{layout, image, text} },
+  "projects": *[_type == "project" && defined(slug.current)]{ "slug": slug.current, title, "place": subtitle, line, stats[]{label, value}, mainImage, "video": mainVideo.asset->url, sections[]{layout, image, text} },
   "about": *[_type == "info" && slug.current == "about"] | order(_updatedAt desc)[0]{
     "press": sections[_type == "publications"][0].items[]{ "source": title, "title": subtitle, "url": href },
     "team": sections[_type == "studio"][0].items[]{ name, role }
@@ -50,7 +50,7 @@ export function merge(data) {
     return {
       slug, title: p.title, place: l.place || caps((p.place || '').split('\n')[0]),
       subtitle: p.line || l.subtitle || '', stats: p.stats?.length ? p.stats : l.stats || [],
-      image: picture(p.mainImage) || l.image,
+      image: picture(p.mainImage) || l.image, video: p.video || null,
       sections: (p.sections || []).map(s => ({ layout: s.layout === 'top-wide' || !s.layout ? 'full' : s.layout, image: picture(s.image), text: paragraphs(s.text) })).filter(s => s.image)
     };
   }).filter(p => p.image);

@@ -1,5 +1,5 @@
 ---
-/* One photograph in its frame. It unrolls when it is scrolled to. */
-const { image, ratio = image.ratio, delay = 0, sizes = '(max-width: 760px) 100vw, 60vw', first = false } = Astro.props;
+/* One photograph in its frame. It unrolls when it is scrolled to. A video, if there is one, plays over the photograph while on screen. */
+const { image, ratio = image.ratio, delay = 0, sizes = '(max-width: 760px) 100vw, 60vw', first = false, video = null } = Astro.props;
 ---
-<span class="im" style={`--a:${ratio};--d:${delay}s`}><span class="cl"><img src={image.src} srcset={image.srcset} sizes={image.srcset && sizes} alt={image.alt} loading={first ? 'eager' : 'lazy'} fetchpriority={first ? 'high' : undefined} decoding="async"></span></span>
+<span class="im" style={`--a:${ratio};--d:${delay}s`}><span class="cl"><img src={image.src} srcset={image.srcset} sizes={image.srcset && sizes} alt={image.alt} loading={first ? 'eager' : 'lazy'} fetchpriority={first ? 'high' : undefined} decoding="async">{video && <video class="mv" src={video} muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>}</span></span>

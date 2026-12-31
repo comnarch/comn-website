@@ -80,6 +80,11 @@ function wire(main) {
   main.querySelectorAll('.acc button').forEach(b => b.onclick = () => {
     b.setAttribute('aria-expanded', b.closest('.ai').classList.toggle('shown'));
   });
+  /* project videos play only while on screen, and not at all for people who ask for less motion */
+  if (!still.matches) {
+    const eye = new IntersectionObserver(es => es.forEach(e => { const v = e.target.querySelector('.mv'); e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }), { threshold: 0 });
+    main.querySelectorAll('.mv').forEach(v => { v.muted = true; eye.observe(v.closest('.im')); });
+  }
   const film = main.querySelector('.film');
   if (film) {
     /* the still sits underneath, so there is always a picture; plays on screen only, a click pauses it */

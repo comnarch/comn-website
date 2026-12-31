@@ -87,7 +87,7 @@ nav a:hover::before,nav a:focus-visible::before,nav a[aria-current]::before{tran
   .card:hover .t,.card:focus-visible .t{transform:translateY(-5px)}
   .card:hover .s,.card:focus-visible .s{transform:translateY(5px)}
   .card:hover .rule,.card:focus-visible .rule{transform:none}
-  .card:hover .im.done img{transform:scale(1.025);transition:transform 1.4s var(--glide)}
+  .card:hover .im.done img,.card:hover .im.done video{transform:scale(1.025);transition:transform 1.4s var(--glide)}
 }
 
 /* Shared sections */
