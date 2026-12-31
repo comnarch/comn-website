@@ -11,5 +11,5 @@ for (let n = 0, r = 0; n < projects.length; r++) { const row = STAGGER[r % STAGG
 ---
 <Page title="Residential projects" id="residential" description="Houses, multi-unit housing and adaptive reuse in Toronto and southern Ontario by COMN Architects." image={projects[0]?.image.src}>
   <h1 class="vh" tabindex="-1">Residential projects</h1>
-  {rows.map((row, r) => <div class="srow">{row.map(({ cell: [col, span, drop], project }, i) => <Card project={project} delay={i * .14} drift={i ? .07 : -.04} css={`--col:${col};--span:${span};--drop:${drop}`} first={!r} sizes={`(max-width: 760px) 100vw, ${Math.ceil(span * 8)}vw`} />)}</div>)}
+  {rows.map((row, r) => <div class="srow">{row.map(({ cell: [col, span, drop], project }, i) => <Card project={project} delay={i * .14} drift={i ? .07 : -.04} css={`--col:${col};--span:${span};--drop:${drop};--side:${col === 1 ? 'start' : col + span === 13 ? 'end' : 'center'}`} first={!r} sizes={`(max-width: 760px) 100vw, ${Math.ceil(span * 8)}vw`} />)}</div>)}
 </Page>
