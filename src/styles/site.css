@@ -186,25 +186,15 @@ footer small{display:block;margin-top:34px;font-size:14px;color:var(--soft)}
 .fly{position:fixed;z-index:5;overflow:hidden;will-change:top,left,width,height}
 .fly img{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);object-fit:cover}
 
-/* Wider than 1920px: pictures keep the size they have at 1920, and the space around them grows instead */
+/* Project pages on windows wider than 1920px: pictures keep the size they have at 1920, and the space around them grows instead */
 @media(min-width:1921px){
-  :root{--m:4.4vw}
-  .f1{width:1139px}
-  .f2{width:527px;justify-self:end;margin-top:518px}
-  .f3{width:680px;justify-self:center;margin-top:-96px}
-  .srow{column-gap:51px}
-  .srow .card{width:calc(var(--span)*150px - 51px);justify-self:var(--side,center);margin-top:calc(var(--drop)*19.2px)}
-  .open .im{--h:min(900px,max(400px,calc(100svh - var(--head) - 100px)));max-width:660px}
   .ph .im{--h:min(860px,max(400px,calc(100svh - var(--head) - 151px)));width:min(calc(var(--h)*var(--a)),1152px)}
-  .sec{column-gap:59px}
   .sec .im{width:100%}
   .left-wide .im,.right-wide .im{max-width:997px}
-  .left-narrow .im{max-width:695px;justify-self:end}
-  .right-narrow .im{max-width:695px}
-  .right-wide .im,.right-narrow .im{justify-self:end}
+  .left-narrow .im,.right-narrow .im{max-width:695px}
+  .right-wide .im,.right-narrow .im,.left-narrow .im{justify-self:end}
   .full .im{max-width:1450px;justify-self:center}
   .next .im{width:100%;max-width:833px;justify-self:end}
-  .ill{width:100%;max-width:636px;justify-self:end}
 }
 
 @media(max-width:760px){
