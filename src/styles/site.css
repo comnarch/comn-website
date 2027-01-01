@@ -208,7 +208,8 @@ footer small{display:block;margin-top:34px;font-size:14px;color:var(--soft)}
   .all{padding:0}
   .srow{margin:0}.srow .card:nth-child(even){width:70%;margin-left:auto}.srow:nth-of-type(even) .card:first-child{width:74%;margin-left:8%}
   .ain{grid-template-columns:minmax(0,1fr);gap:26px}
-  .name{width:72%;justify-self:start}.intro .big{font-size:24px}
+  .name{display:none}   /* no logo animation on small screens */
+  .intro .big{font-size:24px}
   .two,.intro,.open,.block,footer{grid-template-columns:minmax(0,1fr);gap:36px}
   .open .im{width:100%;order:-1}
   .ph{flex-direction:column-reverse;align-items:stretch;gap:24px}

@@ -100,6 +100,7 @@ function wire(main) {
     const b = v.parentNode; let held = still.matches, near = false;
     v.muted = true;
     const run = () => { near && !held ? v.play().catch(() => {}) : v.pause(); b.setAttribute('aria-label', (held ? 'Play' : 'Pause') + ' animation: the COM_N logo opens to read Collab: McNeil + Nam'); };
+    if (held && innerWidth > 760) v.preload = 'metadata';
     if (held) v.addEventListener('loadedmetadata', () => { v.currentTime = v.duration * .45; }, { once: true });
     const eye = new IntersectionObserver(es => { near = es[es.length - 1].isIntersecting; run(); }, { threshold: .2 });
     eye.observe(b);
