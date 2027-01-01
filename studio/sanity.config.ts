@@ -6,7 +6,7 @@ import {schemaTypes} from './schemaTypes'
 export default defineConfig({
   name: 'default',
   title: 'COMN website',
-  projectId: '6uk46kal',
+  projectId: 'emw1jnbv',
   dataset: 'production',
   plugins: [
     structureTool({
@@ -15,5 +15,11 @@ export default defineConfig({
   ],
   schema: {
     types: schemaTypes,
+    templates: (all) => all.filter((t) => t.schemaType === 'project'),
+  },
+  document: {
+    /* the pages are one of a kind: edit and publish, never delete or copy */
+    actions: (all, {schemaType}) =>
+      schemaType === 'project' ? all : all.filter(({action}) => action && ['publish', 'discardChanges', 'restore'].includes(action)),
   },
 })

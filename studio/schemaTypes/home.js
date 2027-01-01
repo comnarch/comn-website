@@ -1,40 +1,27 @@
-import { BsHouse } from "react-icons/bs";
+import {BsHouse} from 'react-icons/bs'
 
-const home = {
-  name: "home",
-  title: "Home",
-  type: "document",
+export default {
+  name: 'home',
+  title: 'Home and project order',
+  type: 'document',
   icon: BsHouse,
   fields: [
     {
-      name: "projects",
-      title: "Projects",
-      type: "array",
-      of: [
-        {
-          type: "reference",
-          name: "project",
-          title: "Project",
-          to: [{ type: "project" }],
-          validation: Rule => Rule.required()
-        },
-      ],
-      validation: (Rule) => Rule.required(),
+      name: 'featured',
+      title: 'Featured on the home page',
+      description: 'Three projects, in order',
+      type: 'array',
+      of: [{type: 'reference', to: [{type: 'project'}]}],
+      validation: (Rule) => Rule.length(3).unique(),
     },
     {
-      name: "featured",
-      title: "Featured on the home page",
-      description: "New site: the three projects on the home page, in order",
-      type: "array",
-      of: [{ type: "reference", to: [{ type: "project" }] }],
-      validation: (Rule) => Rule.max(3).unique(),
+      name: 'projects',
+      title: 'All projects, in order',
+      description: 'A project appears on the site only when it is in this list. Drag to reorder.',
+      type: 'array',
+      of: [{type: 'reference', to: [{type: 'project'}]}],
+      validation: (Rule) => Rule.required().unique(),
     },
   ],
-  preview: {
-    prepare() {
-      return {title: "Home"}
-    }
-  }
-};
-
-export default home;
+  preview: {prepare: () => ({title: 'Home and project order'})},
+}

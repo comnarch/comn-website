@@ -1,31 +1,15 @@
-import {BsBuilding, BsGear, BsHouse, BsPerson} from 'react-icons/bs'
-import {StructureResolver} from 'sanity/structure'
+import {BsBriefcase, BsBuilding, BsHouse, BsPerson} from 'react-icons/bs'
+import type {StructureResolver} from 'sanity/structure'
 
-export const structure: StructureResolver = (S) =>
-  S.list()
-    .title('Studio')
+export const structure: StructureResolver = (S) => {
+  const page = (id: string, title: string, icon: any) =>
+    S.listItem().id(id).title(title).icon(icon).child(S.document().id(id).title(title).documentId(id).schemaType(id))
+  return S.list()
+    .title('COMN website')
     .items([
-      S.listItem()
-        .id('meta')
-        .title('Meta')
-        .icon(BsGear)
-        .child(S.document().id('meta').title('Meta').documentId('meta').schemaType('meta')),
-      S.listItem()
-        .id('home')
-        .title('Home')
-        .icon(BsHouse)
-        .child(S.document().id('home').title('Home').documentId('home').schemaType('home')),
-      S.documentTypeListItem('project').title('Project'),
-      S.listItem()
-        .id('commercialPage')
-        .title('Commercial page')
-        .icon(BsBuilding)
-        .child(S.document().id('commercialPage').title('Commercial page').documentId('commercialPage').schemaType('commercialPage')),
-      S.listItem()
-        .id('studioPage')
-        .title('Studio page')
-        .icon(BsPerson)
-        .child(S.document().id('studioPage').title('Studio page').documentId('eff930f6-d1ec-4195-b802-6b1e182df3a9').schemaType('info')),
-      S.divider(),
-      S.documentTypeListItem('info').title('Info pages (previous site)'),
+      page('home', 'Home and project order', BsHouse),
+      S.documentTypeListItem('project').title('Projects').icon(BsBuilding),
+      page('commercialPage', 'Commercial page', BsBriefcase),
+      page('studioPage', 'Studio page', BsPerson),
     ])
+}

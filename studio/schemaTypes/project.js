@@ -1,58 +1,53 @@
-import {BsFileEarmark} from 'react-icons/bs'
+import {BsBuilding} from 'react-icons/bs'
 
-const videoOrImage = (Rule) =>
-  Rule.custom((field, context) =>
-    context.document.videoUrl === undefined && field === undefined
-      ? 'Either Video url or Image must have a value'
-      : true,
-  )
+const photo = (name, title, description) => ({
+  name,
+  title,
+  description,
+  type: 'image',
+  options: {hotspot: true},
+  validation: (Rule) => Rule.required(),
+  fields: [
+    {
+      name: 'alt',
+      title: 'What the photo shows',
+      type: 'string',
+      description: 'A few words, for search engines and people who can’t see it',
+      validation: (Rule) => Rule.required(),
+    },
+  ],
+})
 
-const project = {
+export default {
   name: 'project',
   title: 'Project',
   type: 'document',
-  icon: BsFileEarmark,
+  icon: BsBuilding,
   fields: [
-    {
-      name: 'title',
-      type: 'string',
-      validation: (Rule) => Rule.required(),
-    },
+    {name: 'title', type: 'string', validation: (Rule) => Rule.required()},
     {
       name: 'slug',
+      title: 'Web address',
       type: 'slug',
-      description: 'The identifier to appear in the project detail page URL',
-      options: {
-        source: 'title',
-        maxLength: 96,
-      },
+      description: 'Press Generate. Changing it later breaks links to the old address.',
+      options: {source: 'title'},
       validation: (Rule) => Rule.required(),
     },
+    {name: 'place', type: 'string', description: 'For example: Toronto', validation: (Rule) => Rule.required()},
+    {name: 'subtitle', title: 'One-sentence subtitle', type: 'text', rows: 2, description: 'Shown under the title on the project page, and by Google'},
+    photo('image', 'Main image', 'Used on the home page, the Residential page and at the top of the project page'),
     {
-      name: 'subtitle',
-      title: 'Subtitle',
-      type: 'text',
-      description: 'Text to appear below the title',
-      validation: (Rule) => Rule.required(),
-    },
-    {
-      name: 'year',
-      title: 'Year',
-      type: 'string',
-      description: 'Optional year to be displayed on the project detail page',
-    },
-    {
-      name: 'line',
-      title: 'One-sentence subtitle',
-      type: 'text',
-      rows: 2,
-      description: 'New site: appears under the title on the project page',
+      name: 'video',
+      title: 'Main video (optional)',
+      type: 'file',
+      options: {accept: 'video/mp4'},
+      description: 'Plays over the main image, without sound. MP4, 10 to 15 seconds, under 5 MB. Keep the main image filled in.',
     },
     {
       name: 'stats',
       title: 'Project statistics',
       type: 'array',
-      description: 'New site: add as many as you like and drag to reorder. Leave out any you don’t have.',
+      description: 'Add as many as you like and drag to reorder. Leave out any you don’t have.',
       of: [
         {
           type: 'object',
@@ -66,120 +61,41 @@ const project = {
       ],
     },
     {
-      name: 'mainLayout',
-      title: 'Main layout',
-      description: 'The layout for the main image in the list of projects on the home page',
-      type: 'string',
-      options: {
-        layout: 'radio',
-        list: [
-          {title: 'Left narrow', value: 'left-narrow'},
-          {title: 'Right narrow', value: 'right-narrow'},
-          {title: 'Left wide', value: 'left-wide'},
-          {title: 'Right wide', value: 'right-wide'},
-          {title: 'Full width', value: 'full-width'},
-        ],
-      },
-    },
-    {
-      name: 'mainImage',
-      title: 'Main image',
-      description:
-        'The main image displays at the top of each project page, and in the list of projects on the home page',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
-      fields: [
+      name: 'sections',
+      title: 'Photos and text',
+      type: 'array',
+      description: 'Down the project page, in order. Drag to reorder.',
+      of: [
         {
-          name: 'alt',
-          type: 'string',
-          title: 'Alt text',
-          validation: (Rule) => Rule.required(),
-          options: {
-            isHighlighted: true,
+          type: 'object',
+          name: 'section',
+          fields: [
+            {
+              name: 'layout',
+              title: 'Photo size and side',
+              type: 'string',
+              initialValue: 'left-wide',
+              options: {
+                layout: 'radio',
+                list: [
+                  {title: 'Full width', value: 'full'},
+                  {title: 'Left, large', value: 'left-wide'},
+                  {title: 'Left, small', value: 'left-narrow'},
+                  {title: 'Right, large', value: 'right-wide'},
+                  {title: 'Right, small', value: 'right-narrow'},
+                ],
+              },
+              validation: (Rule) => Rule.required(),
+            },
+            photo('image', 'Photo'),
+            {name: 'text', title: 'Text beside it (optional)', type: 'text', rows: 8, description: 'Leave an empty line between paragraphs'},
+          ],
+          preview: {
+            select: {title: 'image.alt', subtitle: 'text', media: 'image'},
           },
         },
       ],
     },
-    {
-      name: 'mainVideo',
-      title: 'Main video',
-      description: 'The video to display over the main image',
-      type: 'file',
-      options: {
-        accept: 'video/mp4',
-      },
-    },
-    {
-      name: 'sections',
-      type: 'array',
-      of: [
-        {
-          name: 'section',
-          type: 'object',
-          fields: [
-            {
-              name: 'layout',
-              description: 'Where is the image positioned in this section?',
-              type: 'string',
-              options: {
-                layout: 'radio',
-                list: [
-                  {title: 'Left narrow', value: 'left-narrow'},
-                  {title: 'Right narrow', value: 'right-narrow'},
-                  {title: 'Left wide', value: 'left-wide'},
-                  {title: 'Right wide', value: 'right-wide'},
-                  {title: 'Top wide', value: 'top-wide'},
-                ],
-              },
-            },
-            {
-              name: 'image',
-              type: 'image',
-              fields: [
-                {
-                  name: 'alt',
-                  type: 'string',
-                  title: 'Alt text',
-                  validation: (Rule) => Rule.required(),
-                  options: {
-                    isHighlighted: true,
-                  },
-                },
-              ],
-            },
-            {
-              name: 'text',
-              type: 'array',
-              of: [
-                {
-                  type: 'block',
-                  styles: [
-                    {title: 'Normal', value: 'normal'},
-                    {title: 'Title', value: 'title'},
-                  ],
-                  lists: [],
-                  marks: {
-                    decorators: [],
-                    annotations: [],
-                  },
-                },
-              ],
-            },
-          ],
-        },
-      ],
-    },
   ],
-
-  preview: {
-    select: {
-      title: 'title',
-      subtitle: 'subtitle',
-      media: 'mainImage',
-    },
-  },
+  preview: {select: {title: 'title', subtitle: 'place', media: 'image'}},
 }
-
-export default project
