@@ -32,15 +32,5 @@
         }
       ]
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/editor",
-      "destination": "/editor/index.html"
-    },
-    {
-      "source": "/editor/:path((?!static/).*)",
-      "destination": "/editor/index.html"
-    }
   ]
 }
