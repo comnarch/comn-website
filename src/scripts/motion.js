@@ -22,7 +22,7 @@ const watch = main => main.querySelectorAll('.im:not(.still),.see,.fade,.words')
 let movers = [], ticking = false;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 function gather(main) {
-  movers = still.matches ? [] : [...main.querySelectorAll('[data-drift]')].map(el => ({ el, im: el.querySelector('.im'), k: +el.dataset.drift, grow: 'grow' in el.dataset }));
+  movers = still.matches ? [] : [...main.querySelectorAll('[data-drift]')].map(el => ({ el, im: el.querySelector('.im'), k: +el.dataset.drift * (innerWidth > 760 ? 1 : .25), grow: 'grow' in el.dataset }));
   measure();
 }
 function measure() {

@@ -65,7 +65,10 @@ nav a:hover::before,nav a:focus-visible::before,nav a[aria-current]::before{tran
 .feat{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--m);align-items:start}
 .f1{grid-column:1/9;grid-row:1}.f1 .im{transform-origin:0 100%}
 .f2{grid-column:9/13;grid-row:1;margin-top:27vw}.f2 .im{transform-origin:100% 100%}
-.f3{grid-column:3/8;grid-row:2;margin-top:-5vw}.f3 .im{transform-origin:50% 100%}
+.f3{grid-column:3/8;grid-row:2;margin-top:calc(var(--low)*1vw)}.f3 .im{transform-origin:50% 100%}
+.feat .card,.srow .card{width:min(100%,calc(var(--a)*var(--cap)*1vw))}   /* tall pictures never outgrow the window */
+.f2,.srow .card:nth-child(2){justify-self:end}.f3{justify-self:center}
+.flip .f1{grid-column:1/5}.flip .f2{grid-column:5/13;margin-top:10vw}
 .all{grid-column:9/13;grid-row:2;align-self:end;padding-bottom:84px;font-size:18px}
 .all .more{margin:0}
 .intro{display:grid;grid-template-columns:7fr 5fr;gap:clamp(56px,6.5vw,110px) calc(var(--m)*1.6);align-items:start;padding:clamp(90px,10vw,170px) 0 0}
@@ -76,7 +79,7 @@ nav a:hover::before,nav a:focus-visible::before,nav a[aria-current]::before{tran
 .rec{grid-column:1/-1}.rec h2{font-size:20px}
 
 /* Residential: every project, loosely staggered */
-.srow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:calc(var(--m)*.6);align-items:start;margin-bottom:clamp(48px,6.5vw,120px)}
+.srow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:calc(var(--m)*.6);align-items:start;margin-bottom:clamp(72px,6.5vw,120px)}
 .srow .card{grid-column:var(--col)/span var(--span);grid-row:1;margin-top:calc(var(--drop)*1vw)}
 .cap{display:block;text-align:center;padding:20px 0 0;line-height:26px}
 .cap strong{display:block}
@@ -205,6 +208,7 @@ footer small{display:block;margin-top:34px;font-size:14px;color:var(--soft)}
   .feat,.srow{display:block}
   .feat .card,.srow .card{width:84%;margin:0 0 56px}
   .feat .card:nth-child(even){width:68%;margin-left:auto}.feat .f3{width:76%;margin-left:6%}
+  .feat.flip .f1,.srow.flip .card:first-child{width:70%;margin-left:0}.feat.flip .f2,.srow.flip .card:nth-child(2){width:84%;margin-left:auto}
   .all{padding:0}
   .srow{margin:0}.srow .card:nth-child(even){width:70%;margin-left:auto}.srow:nth-of-type(even) .card:first-child{width:74%;margin-left:8%}
   .ain{grid-template-columns:minmax(0,1fr);gap:26px}

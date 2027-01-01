@@ -4,11 +4,16 @@ import Card from '../components/Card.astro';
 import Press from '../components/Press.astro';
 import { getContent } from '../lib/content.js';
 const { projects, featured, studio } = await getContent();
-const three = featured.map(s => projects.find(p => p.slug === s)).filter(Boolean).slice(0, 3), drift = [-.05, .2, -.12];
+const three = featured.map(s => projects.find(p => p.slug === s)).filter(Boolean).slice(0, 3);
+/* The first two places are wide and narrow. If the second picture is the wider one they swap sides,
+   and the third is set clear of both. Heights are in hundredths of the window width. */
+const [a1, a2] = three.map(p => p.image.ratio), flip = a2 > a1 * 1.15, CAP = 44;
+const h1 = Math.min(CAP, 62 / a1), low = flip ? 4 : Math.max(-5, h1 + 4 - Math.max(h1, 27 + 30 / (a2 || 1)));
+const drift = flip ? [-.05, .08, -.05] : [-.05, .2, -.12], wide = flip ? [32, 64, 40] : [64, 32, 40];
 ---
 <Page id="home" description="COMN Architects is an award winning Toronto firm practicing architecture and interior design, with residential and commercial projects across southern Ontario." image={three[0]?.image.src}>
   <h1 class="vh" tabindex="-1">COMN Architects, Toronto</h1>
-  <section class="feat" aria-label="Featured projects">{three.map((p, i) => <Card project={p} delay={i * .15} cls={`f${i + 1}`} drift={drift[i]} grow first={!i} sizes={`(max-width: 760px) 100vw, ${[64, 32, 40][i]}vw`} />)}
+  <section class:list={['feat', { flip }]} style={`--cap:${CAP};--low:${+low.toFixed(1)}`} aria-label="Featured projects">{three.map((p, i) => <Card project={p} delay={i * .15} cls={`f${i + 1}`} drift={drift[i]} grow first={!i} sizes={`(max-width: 760px) 100vw, ${wide[i]}vw`} />)}
   <p class="all fade"><a class="more" href="/residential">All residential projects</a></p></section>
   <section class="intro" aria-label="Studio"><div class="say fade"><p class="big">{studio.heading}</p><a class="more" href="/studio">About the studio</a></div>
   <button class="name" type="button" aria-label="Pause animation: the COM_N logo opens to read Collab: McNeil + Nam"><video class="fade" src="/video/comn-name.mp4" width="754" height="510" muted loop playsinline preload="none" aria-hidden="true"></video></button>
