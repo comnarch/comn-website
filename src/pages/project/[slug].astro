@@ -5,9 +5,12 @@ import Slot from '../../components/Slot.astro';
 import { getContent } from '../../lib/content.js';
 export async function getStaticPaths() {
   const { projects } = await getContent();
-  return projects.map((p, i) => ({ params: { slug: p.slug }, props: { p, next: projects[(i + 1) % projects.length] } }));
+  return projects.map(p => ({ params: { slug: p.slug } }));
 }
-const { p, next } = Astro.props;
+const { projects } = await getContent();
+const at = projects.findIndex(x => x.slug === Astro.params.slug);
+if (at < 0) return new Response(null, { status: 404 });
+const p = projects[at], next = projects[(at + 1) % projects.length];
 const about = { '@context': 'https://schema.org', '@type': 'CreativeWork', name: p.title, description: p.subtitle, locationCreated: p.place, creator: { '@id': 'https://www.comnarchitects.com/#firm' } };
 ---
 <Page title={`${p.title}, ${p.place}`} id={`project/${p.slug}`} description={p.subtitle || `${p.title}, a project in ${p.place} by COMN Architects.`} image={p.image.src} data={[about]}>

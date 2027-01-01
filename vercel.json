@@ -22,6 +22,25 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    },
+    {
+      "source": "/editor/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/editor",
+      "destination": "/editor/index.html"
+    },
+    {
+      "source": "/editor/:path((?!static/).*)",
+      "destination": "/editor/index.html"
     }
   ]
 }

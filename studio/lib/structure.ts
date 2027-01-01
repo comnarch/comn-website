@@ -25,6 +25,7 @@ export const structure: StructureResolver = (S) =>
         .id('studioPage')
         .title('Studio page')
         .icon(BsPerson)
-        .child(S.document().id('studioPage').title('Studio page').documentId('studioPage').schemaType('studioPage')),
-      S.documentTypeListItem('info').title('Info Page (current site)'),
+        .child(S.document().id('studioPage').title('Studio page').documentId('eff930f6-d1ec-4195-b802-6b1e182df3a9').schemaType('info')),
+      S.divider(),
+      S.documentTypeListItem('info').title('Info pages (previous site)'),
     ])
